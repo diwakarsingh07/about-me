@@ -6,10 +6,7 @@
 
 <h3 align="left">🛠️ Core Tech Stack</h3>
 <p align="left">
-  <!-- Kali Linux -->
-  <img src="https://jsdelivr.net" width="50" height="50" alt="Kali Linux" />&nbsp;
-  <!-- C Programming -->
-  <img src="https://jsdelivr.net" width="50" height="50" alt="C" />&nbsp;
-  <!-- Python -->
-  <img src="https://jsdelivr.net" width="50" height="50" alt="Python" />
+  <a href="https://skillicons.dev">
+    <img src="https://skillicons.dev" alt="My Skills" />
+  </a>
 </p>
