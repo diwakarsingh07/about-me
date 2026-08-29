@@ -7,6 +7,6 @@
 <h3 align="left">🛠️ Core Tech Stack</h3>
 <p align="left">
   <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev" alt="My Skills" />
+    <img src="https://skillicons.dev" alt="python "/>
   </a>
 </p>
